@@ -43,25 +43,25 @@
 
 ```bash
 # Default: review mode, auto-detect base branch, copy to clipboard
-npx prpack
+npx @antareephaldar/prpack
 
 # Review only staged changes
-npx prpack --staged
+npx @antareephaldar/prpack --staged
 
 # Generate a GitHub PR description
-npx prpack --mode pr --stdout
+npx @antareephaldar/prpack --mode pr --stdout
 
 # Deep security audit
-npx prpack --mode security -o audit.md
+npx @antareephaldar/prpack --mode security -o audit.md
 
 # Compare against a specific branch
-npx prpack --base develop --max-lines 300
+npx @antareephaldar/prpack --base develop --max-lines 300
 
 # Include extra config files
-npx prpack --include package.json,README.md,tsconfig.json
+npx @antareephaldar/prpack --include package.json,README.md,tsconfig.json
 
 # Debug: show raw output without redaction
-npx prpack --no-redact --stdout
+npx @antareephaldar/prpack --no-redact --stdout
 ```
 
 ---
@@ -70,7 +70,7 @@ npx prpack --no-redact --stdout
 
 ```bash
 # Run directly (no install needed)
-npx prpack
+npx @antareephaldar/prpack
 
 # Or install globally
 npm i -g prpack

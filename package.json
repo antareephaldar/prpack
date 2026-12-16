@@ -1,5 +1,5 @@
 {
-  "name": "prpack",
+  "name": "@antareephaldar/prpack",
   "version": "1.0.0",
   "description": "Bundle your branch diff, commits, and modified files into a secret-redacted, paste-ready LLM code review & PR prompt in one command.",
   "keywords": [
