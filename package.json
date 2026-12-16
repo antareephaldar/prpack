@@ -1,0 +1,36 @@
+{
+  "name": "prpack",
+  "version": "1.0.0",
+  "description": "Bundle your branch diff, commits, and modified files into a secret-redacted, paste-ready LLM code review & PR prompt in one command.",
+  "keywords": [
+    "cli",
+    "developer-tools",
+    "llm",
+    "code-review",
+    "pull-request",
+    "nodejs",
+    "zero-dependencies",
+    "git"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/antareephaldar/prpack.git"
+  },
+  "bugs": {
+    "url": "https://github.com/antareephaldar/prpack/issues"
+  },
+  "homepage": "https://github.com/antareephaldar/prpack#readme",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "prpack": "./bin/prpack.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:watch": "node --test --watch",
+    "lint": "node --check bin/prpack.js src/**/*.js test/**/*.js"
+  }
+}
